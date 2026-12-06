@@ -26,6 +26,14 @@
     "model-verification"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/66code-cc/llm-downgrade-check.git"
+  },
+  "homepage": "https://github.com/66code-cc/llm-downgrade-check#readme",
+  "bugs": {
+    "url": "https://github.com/66code-cc/llm-downgrade-check/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   }
