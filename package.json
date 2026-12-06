@@ -1,0 +1,32 @@
+{
+  "name": "llm-downgrade-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to verify whether an OpenAI or Anthropic LLM API relay is returning expected reasoning fidelity (6 BIG-Bench Hard + 2 shep deterministic checks).",
+  "type": "module",
+  "bin": {
+    "llm-downgrade-check": "./bin/llm-downgrade-check.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "llm",
+    "benchmark",
+    "claude-code",
+    "openai",
+    "anthropic",
+    "api-relay",
+    "big-bench-hard",
+    "model-verification"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
