@@ -73,6 +73,12 @@ npx llm-downgrade-check \
 
 Prefer running individual checks in a UI with live streaming output? The exact same 8-question suite is built into [66code /intelligence](https://www.66code.cc/intelligence).
 
+## Related 66code-cc Open-Source Projects
+
+- [`66code-cc/66code-examples`](https://github.com/66code-cc/66code-examples) — Minimal cURL, Python (streaming), Node.js & image generation examples plus Claude Code / Codex / Cursor configs
+- [`66code-cc/mcp-openai-image`](https://github.com/66code-cc/mcp-openai-image) — Zero-dep MCP server for image generation & masked editing inside Claude Code, Cursor, Cline & Cherry Studio
+- [`66code-cc/ComfyUI-OpenAI-Image-Relay`](https://github.com/66code-cc/ComfyUI-OpenAI-Image-Relay) — Universal ComfyUI custom nodes for `/v1/images/generations` and masked `/v1/images/edits`
+
 ## Development & Tests
 
 ```bash
