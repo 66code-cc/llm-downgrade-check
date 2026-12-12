@@ -1,8 +1,8 @@
 # llm-downgrade-check
 
-Zero-dependency CLI to **measure** whether an OpenAI or Anthropic API relay is quietly swapping or downgrading your model — using **6 deterministic BIG-Bench Hard items + 2 shep reasoning/SVG tasks** at `temperature=0`, plus response `model` ID verification and side-by-side endpoint comparison.
+> **Language / 语言**：**English** | [简体中文](./README.zh-CN.md)
 
-> 零依赖 LLM 中转站"降智/掺水"命令行自测工具：用 6 道 BIG-Bench Hard + 2 道 shep 确定性真题（`temperature=0`），测试任意 OpenAI 兼容或 Anthropic 原生接口，支持双站并排对比并输出可直接发帖的 Markdown 评测表。
+Zero-dependency CLI to **measure** whether an OpenAI or Anthropic API relay is quietly swapping or downgrading your model — using **6 deterministic BIG-Bench Hard items + 2 shep reasoning/SVG tasks** at `temperature=0`, plus response `model` ID verification and side-by-side endpoint comparison.
 
 ---
 
@@ -22,7 +22,7 @@ Instead of arguing by vibes, run deterministic checks at `temperature=0`, inspec
 npx llm-downgrade-check \
   --base-url https://api.66code.cc/v1 \
   --api-key sk-your-key \
-  --model gpt-6.1-sol
+  --model gpt-6.3-astra
 ```
 
 ### 2. Test an Anthropic / Claude Code endpoint
