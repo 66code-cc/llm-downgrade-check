@@ -2,7 +2,11 @@
 
 > **语言 / Language**：[English](./README.md) | **简体中文**
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/66code-cc/llm-downgrade-check/blob/main/notebooks/llm_downgrade_check_colab.ipynb)
+
 零依赖命令行工具，用于**量化验证**任意 OpenAI 兼容或 Anthropic 原生 API 中转站是否存在静默降智或模型偷换——采用 **6 道 BIG-Bench Hard + 2 道 shep 确定性真题**（固定 `temperature=0`），同步核验接口返回的真实 `model` 字段，支持双站点并排 `--compare-url` 对比并生成可直接发帖的中文 Markdown 评测表。
+
+> **免本地装 Node · 一键云端沙箱跑分**：点击上方 **Open In Colab** 即可直接在 Google Colab 沙箱里跑单站或双站 `--compare-url` 并排防降智检测并导出 Markdown 报告。
 
 ---
 

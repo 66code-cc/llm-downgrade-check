@@ -2,7 +2,11 @@
 
 > **Language / 语言**：**English** | [简体中文](./README.zh-CN.md)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/66code-cc/llm-downgrade-check/blob/main/notebooks/llm_downgrade_check_colab.ipynb)
+
 Zero-dependency CLI to **measure** whether an OpenAI or Anthropic API relay is quietly swapping or downgrading your model — using **6 deterministic BIG-Bench Hard items + 2 shep reasoning/SVG tasks** at `temperature=0`, plus response `model` ID verification and side-by-side endpoint comparison.
+
+> **Zero-install sandbox:** Click **Open In Colab** above to run `llm-downgrade-check` (including `--compare-url` A/B checks) directly inside a Google Colab sandbox without installing Node locally.
 
 ---
 
