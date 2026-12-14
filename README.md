@@ -79,9 +79,10 @@ Prefer running individual checks in a UI with live streaming output? The exact s
 
 ## Live Benchmarks & Troubleshooting Guides
 
+- **Dedicated Downgrade Verification Guide (English)**: [66code.cc/en/compare/llm-downgrade-check.html](https://66code.cc/en/compare/llm-downgrade-check.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check) ([中文降智自测指南](https://66code.cc/compare/llm-downgrade-check.html))
 - **Dec 2026 11-Model Blind Benchmark**: [GPT-6.3 Astra vs Claude Opus 5.5, Fable 5.2 & Grok 4.7](https://66code.cc/en/gpt-6-3-astra-vs-claude-opus-5-5.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check)
-- **Gateway Comparison**: [66code vs OpenRouter (2026)](https://66code.cc/en/vs-openrouter.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check)
-- **Troubleshooting**: [Fix Claude Code 404, 401 & 429 Errors](https://66code.cc/en/troubleshooting/claude-code-404-rate-limit-fix.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check) · [中文降智自测指南](https://66code.cc/compare/llm-downgrade-check.html)
+- **Gateway Comparison & Cost Audit**: [66code vs OpenRouter (2026)](https://66code.cc/en/vs-openrouter.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check) · [6 Hidden LLM API Cost Traps](https://66code.cc/en/compare/api-cost-traps.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check)
+- **Troubleshooting**: [Fix Claude Code 404, 401 & 429 Errors](https://66code.cc/en/troubleshooting/claude-code-404-rate-limit-fix.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check) · [HTTP 401–524 Error Handbook](https://66code.cc/en/troubleshooting/api-error-codes.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check)
 
 ## Related 66code-cc Open-Source Projects
 
