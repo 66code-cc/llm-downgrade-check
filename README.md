@@ -77,6 +77,12 @@ npx llm-downgrade-check \
 
 Prefer running individual checks in a UI with live streaming output? The exact same 8-question suite is built into [66code /intelligence](https://www.66code.cc/intelligence).
 
+## Live Benchmarks & Troubleshooting Guides
+
+- **Dec 2026 11-Model Blind Benchmark**: [GPT-6.3 Astra vs Claude Opus 5.5, Fable 5.2 & Grok 4.7](https://66code.cc/en/gpt-6-3-astra-vs-claude-opus-5-5.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check)
+- **Gateway Comparison**: [66code vs OpenRouter (2026)](https://66code.cc/en/vs-openrouter.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check)
+- **Troubleshooting**: [Fix Claude Code 404, 401 & 429 Errors](https://66code.cc/en/troubleshooting/claude-code-404-rate-limit-fix.html?utm_source=github&utm_medium=readme&utm_campaign=llm_downgrade_check) · [中文降智自测指南](https://66code.cc/compare/llm-downgrade-check.html)
+
 ## Related 66code-cc Open-Source Projects
 
 - [`66code-cc/66code-examples`](https://github.com/66code-cc/66code-examples) — Minimal cURL, Python (streaming), Node.js & image generation examples plus Claude Code / Codex / Cursor configs
